@@ -1,0 +1,1884 @@
+{
+    "questions": [
+            {
+                "question": "Which planet is known as the Red Planet?",
+                "options": ["Earth", "Mars", "Jupiter", "Venus"],
+                "correct_answer": "Mars"
+            },
+            {
+                "question": "What is the capital of France?",
+                "options": ["London", "Berlin", "Paris", "Rome"],
+                "correct_answer": "Paris"
+            },
+            {
+                "question": "What is the largest ocean on Earth?",
+                "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+                "correct_answer": "Pacific Ocean"
+            },
+            {
+                "question": "Who wrote the play 'Romeo and Juliet'?",
+                "options": ["William Shakespeare", "Mark Twain", "Jane Austen", "Charles Dickens"],
+                "correct_answer": "William Shakespeare"
+            },
+            {
+                "question": "What is the chemical symbol for gold?",
+                "options": ["Au", "Ag", "Gd", "Go"],
+                "correct_answer": "Au"
+            },
+            {
+                "question": "Which country is home to the Great Barrier Reef?",
+                "options": ["Brazil", "Australia", "South Africa", "India"],
+                "correct_answer": "Australia"
+            },
+            {
+                "question": "How many continents are there on Earth?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "7"
+            },
+            {
+                "question": "What is the tallest mountain in the world?",
+                "options": ["K2", "Mount Everest", "Kangchenjunga", "Lhotse"],
+                "correct_answer": "Mount Everest"
+            },    
+            {
+                "question": "How many bones are in the human body?",
+                "options": ["196", "206", "216", "226"],
+                "correct_answer": "206"
+            },
+            {
+                "question": "What food never spoils?",
+                "options": ["Sugar", "Honey", "Salt", "Rice"],
+                "correct_answer": "Honey"
+            },
+            {
+                "question": "What is the largest planet in the solar system?",
+                "options": ["Saturn", "Earth", "Jupiter", "Mars"],
+                "correct_answer": "Jupiter"
+            },
+            {
+                "question": "Which artist painted the Mona Lisa?",
+                "options": ["Vincent van Gogh", "Claude Monet", "Pablo Picasso", "Leonardo da Vinci"],
+                "correct_answer": "Leonardo da Vinci"
+            },
+            {
+                "question": "What is the chemical symbol for sodium?",
+                "options": ["So", "Na", "Sd", "Ns"],
+                "correct_answer": "Na"
+            },
+            {
+                "question": "Which element is liquid at room temperature?",
+                "options": ["Mercury", "Iron", "Gold", "Aluminium"],
+                "correct_answer": "Mercury"
+            },
+            {
+                "question": "Who was the first person to walk on the moon?",
+                "options": ["Buzz Aldrin", "Yuri Gagarin", "Neil Armstrong", "Michael Collins"],
+                "correct_answer": "Neil Armstrong"
+            },
+            {
+                "question": "What is the name of SpongeBob SquarePants pet snail?",
+                "options": ["Gary", "Garrett", "Garris", "Gordon"],
+                "correct_answer": "Gary"
+            },
+            {
+                "question": "What is the largest animal in the world?",
+                "options": ["Elephant", "Giraffe", "Great White Shark", "Blue Whale"],
+                "correct_answer": "Blue Whale"
+            },
+            {
+                "question": "Which country is the largest producer of coffee?",
+                "options": ["Vietnam", "Indonesia", "Colombia", "Brazil"],
+                "correct_answer": "Brazil"
+            },
+            {
+                "question": "What gas do plants absorb from the atmosphere?",
+                "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+                "correct_answer": "Carbon Dioxide"
+            },
+            {
+                "question": "What is the longest river in the world?",
+                "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+                "correct_answer": "Nile"
+            },
+            {
+                "question": "Who was the first President of the United States?",
+                "options": ["Thomas Jefferson", "George Washington", "Abraham Lincoln", "John Adams"],
+                "correct_answer": "George Washington"
+            },
+            {
+                "question": "Who wrote '1984'?",
+                "options": ["George Orwell", "Aldous Huxley", "Ray Bradbury", "Jules Verne"],
+                "correct_answer": "George Orwell"
+            },
+            {
+                "question": "What is the chemical symbol for sodium?",
+                "options": ["Na", "So", "Sn", "Sd"],
+                "correct_answer": "Na"
+            },
+            {
+                "question": "Which country has the most natural lakes?",
+                "options": ["Canada", "USA", "Russia", "Brazil"],
+                "correct_answer": "Canada"
+            },
+            {
+                "question": "What is the capital of Japan?",
+                "options": ["Beijing", "Tokyo", "Seoul", "Bangkok"],
+                "correct_answer": "Tokyo"
+            },
+            {
+                "question": "Which artist painted the Mona Lisa?",
+                "options": ["Vincent van Gogh", "Claude Monet", "Pablo Picasso", "Leonardo da Vinci"],
+                "correct_answer": "Leonardo da Vinci"
+            },
+            {
+                "question": "What is the powerhouse of the cell?",
+                "options": ["Nucleus", "Chloroplast", "Mitochondria", "Golgi body"],
+                "correct_answer": "Mitochondria"
+            },
+            {
+                "question": "Which superhero is known as the Dark Knight?",
+                "options": ["Superman", "Batman", "Iron Man", "Spider-Man"],
+                "correct_answer": "Batman"
+            },
+            {
+                "question": "What is the largest animal in the world?",
+                "options": ["Elephant", "Giraffe", "Great White Shark", "Blue Whale"],
+                "correct_answer": "Blue Whale"
+            },
+            {
+                "question": "Which TV series features characters named Rachel, Ross, and Monica?",
+                "options": ["Seinfeld", "Friends", "How I Met Your Mother", "The Office"],
+                "correct_answer": "Friends"
+            },
+            {
+                "question": "How many planets are in our solar system?",
+                "options": ["7", "8", "9", "10"],
+                "correct_answer": "8"
+            },
+            {
+                "question": "Which novel begins with 'Call me Ishmael'?",
+                "options": ["Moby-Dick", "The Old Man and the Sea", "Heart of Darkness", "Great Expectations"],
+                "correct_answer": "Moby-Dick"
+            },
+            {
+                "question": "Which movie features a DeLorean time machine?",
+                "options": ["The Matrix", "Back to the Future", "Inception", "Star Wars"],
+                "correct_answer": "Back to the Future"
+            },
+            {
+                "question": "What is the capital of Australia?",
+                "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+                "correct_answer": "Canberra"
+            },
+            {
+                "question": "What ancient civilization built the pyramids?",
+                "options": ["Greeks", "Romans", "Egyptians", "Babylonians"],
+                "correct_answer": "Egyptians"
+            },
+            {
+                "question": "Who wrote 'Pride and Prejudice'?",
+                "options": ["Emily Brontë", "Jane Austen", "Mary Shelley", "Charlotte Brontë"],
+                "correct_answer": "Jane Austen"
+            },
+            {
+                "question": "Who was the first person to walk on the moon?",
+                "options": ["Buzz Aldrin", "Yuri Gagarin", "Neil Armstrong", "Michael Collins"],
+                "correct_answer": "Neil Armstrong"
+            },
+            {
+                "question": "What is the name of Harry Potter's pet owl?",
+                "options": ["Errol", "Hedwig", "Crookshanks", "Fang"],
+                "correct_answer": "Hedwig"
+            },
+            {
+                "question": "Which country is the largest producer of coffee?",
+                "options": ["Vietnam", "Indonesia", "Colombia", "Brazil"],
+                "correct_answer": "Brazil"
+            },
+            {
+                "question": "In what fictional land does 'The Chronicles of Narnia' take place?",
+                "options": ["Westeros", "Narnia", "Middle-earth", "Hogwarts"],
+                "correct_answer": "Narnia"
+            },
+            {
+                "question": "What is the tallest mountain in the world?",
+                "options": ["K2", "Mount Everest", "Kangchenjunga", "Lhotse"],
+                "correct_answer": "Mount Everest"
+            },
+            {
+                "question": "What is the smallest continent?",
+                "options": ["Europe", "Australia", "Antarctica", "South America"],
+                "correct_answer": "Australia"
+            },
+            {
+                "question": "Which planet has the most moons?",
+                "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+                "correct_answer": "Saturn"
+            },
+            {
+                "question": "What color do you get when you mix red and white?",
+                "options": ["Pink", "Purple", "Orange", "Brown"],
+                "correct_answer": "Pink"
+            },
+            {
+                "question": "What is the largest mammal?",
+                "options": ["Elephant", "Blue Whale", "Giraffe", "Hippopotamus"],
+                "correct_answer": "Blue Whale"
+            },
+            {
+                "question": "Which shape has three sides?",
+                "options": ["Square", "Rectangle", "Triangle", "Circle"],
+                "correct_answer": "Triangle"
+            },
+            {
+                "question": "Which fruit is yellow and curved?",
+                "options": ["Apple", "Banana", "Grapes", "Mango"],
+                "correct_answer": "Banana"
+            },
+            {
+                "question": "Which day comes after Friday?",
+                "options": ["Monday", "Thursday", "Saturday", "Wednesday"],
+                "correct_answer": "Saturday"
+            },
+            {
+                "question": "Which instrument has six strings?",
+                "options": ["Flute", "Drum", "Guitar", "Piano"],
+                "correct_answer": "Guitar"
+            },
+            {
+                "question": "What is the tallest animal in the world?",
+                "options": ["Elephant", "Giraffe", "Lion", "Kangaroo"],
+                "correct_answer": "Giraffe"
+            },
+            {
+                "question": "Which ocean is the largest?",
+                "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
+                "correct_answer": "Pacific"
+            },
+            {
+                "question": "How many continents are there on Earth?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "7"
+            },
+            {
+                "question": "Which country is famous for the Eiffel Tower?",
+                "options": ["Germany", "Italy", "France", "Spain"],
+                "correct_answer": "France"
+            },
+            {
+                "question": "What do bees produce?",
+                "options": ["Milk", "Honey", "Butter", "Juice"],
+                "correct_answer": "Honey"
+            },
+            {
+                "question": "How many hours are in a day?",
+                "options": ["12", "24", "36", "48"],
+                "correct_answer": "24"
+            },
+            {
+                "question": "What is the freezing point of water?",
+                "options": ["0°C", "10°C", "32°C", "100°C"],
+                "correct_answer": "0°C"
+            },
+            {
+                "question": "Which bird is known for mimicking sounds?",
+                "options": ["Eagle", "Parrot", "Owl", "Pigeon"],
+                "correct_answer": "Parrot"
+            },
+            {
+                "question": "Which gas do humans need to breathe?",
+                "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Hydrogen"],
+                "correct_answer": "Oxygen"
+            },
+            {
+                "question": "What is the smallest planet in our solar system?",
+                "options": ["Mars", "Mercury", "Venus", "Pluto"],
+                "correct_answer": "Mercury"
+            },
+            {
+                "question": "What is the color of a stop sign?",
+                "options": ["Red", "Green", "Blue", "Yellow"],
+                "correct_answer": "Red"
+            },
+            {
+                "question": "What do you call a baby dog?",
+                "options": ["Kitten", "Cub", "Puppy", "Foal"],
+                "correct_answer": "Puppy"
+            },
+            {
+                "question": "What does a thermometer measure?",
+                "options": ["Speed", "Temperature", "Distance", "Weight"],
+                "correct_answer": "Temperature"
+            },
+            {
+                "question": "Which month has 28 or 29 days?",
+                "options": ["January", "February", "April", "June"],
+                "correct_answer": "February"
+            },
+            {
+                "question": "Which body part helps you see?",
+                "options": ["Ears", "Nose", "Eyes", "Mouth"],
+                "correct_answer": "Eyes"
+            },
+            {
+                "question": "How many wheels does a tricycle have?",
+                "options": ["1", "2", "3", "4"],
+                "correct_answer": "3"
+            },
+            {
+                "question": "Which vegetable is orange and good for eyesight?",
+                "options": ["Broccoli", "Spinach", "Carrot", "Potato"],
+                "correct_answer": "Carrot"
+            },
+            {
+                "question": "What is H2O more commonly known as?",
+                "options": ["Water", "Salt", "Oxygen", "Sugar"],
+                "correct_answer": "Water"
+            },
+            {
+                "question": "How many colors are there in a rainbow?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "7"
+            },
+            {
+                "question": "Which sport uses a bat and a ball?",
+                "options": ["Tennis", "Cricket", "Soccer", "Swimming"],
+                "correct_answer": "Cricket"
+            },
+            {
+                "question": "What is the first letter of the English alphabet?",
+                "options": ["A", "B", "C", "D"],
+                "correct_answer": "A"
+            },
+            {
+                "question": "Which country is shaped like a boot?",
+                "options": ["Brazil", "India", "Italy", "China"],
+                "correct_answer": "Italy"
+            },
+            {
+                "question": "Which animal lives in a den?",
+                "options": ["Lion", "Cow", "Sheep", "Deer"],
+                "correct_answer": "Lion"
+            },
+            {
+                "question": "What is the color of grass?",
+                "options": ["Red", "Blue", "Green", "Purple"],
+                "correct_answer": "Green"
+            },
+            {
+                "question": "Which number comes after 9?",
+                "options": ["10", "11", "8", "7"],
+                "correct_answer": "10"
+            },
+            {
+                "question": "What is the main ingredient in bread?",
+                "options": ["Rice", "Flour", "Sugar", "Salt"],
+                "correct_answer": "Flour"
+            },
+            {
+                "question": "Which planet do we live on?",
+                "options": ["Mars", "Earth", "Venus", "Jupiter"],
+                "correct_answer": "Earth"
+            },
+            {
+                "question": "What is the name of the fairy in Peter Pan?",
+                "options": ["Tinker Bell", "Cinderella", "Snow White", "Belle"],
+                "correct_answer": "Tinker Bell"
+            },
+            {
+                "question": "Which number is the smallest?",
+                "options": ["3", "7", "2", "9"],
+                "correct_answer": "2"
+            },
+            {
+                "question": "Which object tells time?",
+                "options": ["Mirror", "Clock", "Phone", "Book"],
+                "correct_answer": "Clock"
+            },
+            {
+                "question": "What do cows drink?",
+                "options": ["Milk", "Water", "Juice", "Soda"],
+                "correct_answer": "Water"
+            },
+            {
+                "question": "What is the name of the toy cowboy in Toy Story?",
+                "options": ["Buzz", "Woody", "Andy", "Jessie"],
+                "correct_answer": "Woody"
+            },
+            {
+                "question": "What is 5 + 3?",
+                "options": ["6", "7", "8", "9"],
+                "correct_answer": "8"
+            },
+            {
+                "question": "What do you use to write on a blackboard?",
+                "options": ["Marker", "Pen", "Chalk", "Crayon"],
+                "correct_answer": "Chalk"
+            },
+            {
+                "question": "Which animal says 'moo'?",
+                "options": ["Sheep", "Cow", "Horse", "Pig"],
+                "correct_answer": "Cow"
+            },
+            {
+                "question": "What is ice made from?",
+                "options": ["Snow", "Air", "Water", "Steam"],
+                "correct_answer": "Water"
+            },
+            {
+                "question": "Which season is the coldest?",
+                "options": ["Spring", "Summer", "Autumn", "Winter"],
+                "correct_answer": "Winter"
+            },
+            {
+                "question": "Which planet is closest to the sun?",
+                "options": ["Venus", "Mars", "Earth", "Mercury"],
+                "correct_answer": "Mercury"
+            },
+            {
+                "question": "Which famous scientist developed the theory of gravity?",
+                "options": ["Einstein", "Curie", "Newton", "Galileo"],
+                "correct_answer": "Newton"
+            },
+            {
+                "question": "Which shape has no corners?",
+                "options": ["Square", "Rectangle", "Triangle", "Circle"],
+                "correct_answer": "Circle"
+            },
+            {
+                "question": "Which country is home to the Great Wall?",
+                "options": ["India", "China", "Japan", "Russia"],
+                "correct_answer": "China"
+            },
+            {
+                "question": "What is the name of Mickey Mouse's dog?",
+                "options": ["Goofy", "Pluto", "Scooby", "Max"],
+                "correct_answer": "Pluto"
+            },
+            {
+                "question": "How many toes does a human have?",
+                "options": ["5", "8", "10", "12"],
+                "correct_answer": "10"
+            },
+            {
+                "question": "Which fruit has seeds on the outside?",
+                "options": ["Apple", "Banana", "Strawberry", "Pear"],
+                "correct_answer": "Strawberry"
+            },
+            {
+                "question": "Which vehicle travels in space?",
+                "options": ["Car", "Helicopter", "Spaceship", "Boat"],
+                "correct_answer": "Spaceship"
+            },
+            {
+                "question": "What do you use to cut paper?",
+                "options": ["Ruler", "Pen", "Scissors", "Glue"],
+                "correct_answer": "Scissors"
+            },
+            {
+                "question": "Which sport is played with a hoop?",
+                "options": ["Soccer", "Basketball", "Tennis", "Hockey"],
+                "correct_answer": "Basketball"
+            },
+            {
+                "question": "What is the opposite of 'hot'?",
+                "options": ["Warm", "Cold", "Cool", "Boiling"],
+                "correct_answer": "Cold"
+            },
+            {
+                "question": "What is the color of lemons?",
+                "options": ["Yellow", "Green", "Red", "Purple"],
+                "correct_answer": "Yellow"
+            },
+            {
+                "question": "Which animal is the largest on land?",
+                "options": ["Tiger", "Elephant", "Hippo", "Rhino"],
+                "correct_answer": "Elephant"
+            },
+            {
+                "question": "Which month comes after October?",
+                "options": ["August", "December", "November", "January"],
+                "correct_answer": "November"
+            },
+            {
+                "question": "What color are ripe bananas?",
+                "options": ["Green", "Yellow", "Red", "Purple"],
+                "correct_answer": "Yellow"
+            },
+            {
+                "question": "What do you wear on your feet?",
+                "options": ["Shirts", "Shoes", "Hats", "Gloves"],
+                "correct_answer": "Shoes"
+            },
+            {
+                "question": "Which sense do you use to smell?",
+                "options": ["Sight", "Touch", "Hearing", "Smell"],
+                "correct_answer": "Smell"
+            },
+            {
+                "question": "What do you call frozen water?",
+                "options": ["Steam", "Snow", "Ice", "Rain"],
+                "correct_answer": "Ice"
+            },
+            {
+                "question": "What animal is known for building dams?",
+                "options": ["Otter", "Beaver", "Bear", "Moose"],
+                "correct_answer": "Beaver"
+            },
+            {
+                "question": "Which toy is round and used for bouncing?",
+                "options": ["Ball", "Block", "Puzzle", "Crayon"],
+                "correct_answer": "Ball"
+            },
+            {
+                "question": "What do you use to brush your teeth?",
+                "options": ["Comb", "Toothbrush", "Towel", "Soap"],
+                "correct_answer": "Toothbrush"
+            },
+            {
+                "question": "What sound does a duck make?",
+                "options": ["Moo", "Quack", "Baa", "Oink"],
+                "correct_answer": "Quack"
+            },
+            {
+                "question": "How many sides does a square have?",
+                "options": ["3", "4", "5", "6"],
+                "correct_answer": "4"
+            },
+            {
+                "question": "What grows from an acorn?",
+                "options": ["Pine tree", "Oak tree", "Maple tree", "Apple tree"],
+                "correct_answer": "Oak tree"
+            },
+            {
+                "question": "What is a baby cat called?",
+                "options": ["Puppy", "Kitten", "Cub", "Chick"],
+                "correct_answer": "Kitten"
+            },
+            {
+                "question": "What color are strawberries?",
+                "options": ["Blue", "Yellow", "Red", "Green"],
+                "correct_answer": "Red"
+            },
+            {
+                "question": "Which part of the body do you use to hear?",
+                "options": ["Nose", "Mouth", "Ears", "Eyes"],
+                "correct_answer": "Ears"
+            },
+            {
+                "question": "Which planet has rings?",
+                "options": ["Mars", "Venus", "Saturn", "Mercury"],
+                "correct_answer": "Saturn"
+            },
+            {
+                "question": "What do you use to eat soup?",
+                "options": ["Fork", "Knife", "Spoon", "Chopsticks"],
+                "correct_answer": "Spoon"
+            },
+            {
+                "question": "Which season comes after spring?",
+                "options": ["Winter", "Autumn", "Summer", "Fall"],
+                "correct_answer": "Summer"
+            },
+            {
+                "question": "How many days are there in a week?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "7"
+            },
+            {
+                "question": "What is a group of lions called?",
+                "options": ["Herd", "Pack", "Pride", "Swarm"],
+                "correct_answer": "Pride"
+            },
+            {
+                "question": "What does a caterpillar turn into?",
+                "options": ["Bee", "Butterfly", "Frog", "Worm"],
+                "correct_answer": "Butterfly"
+            },
+            {
+                "question": "What is the opposite of 'day'?",
+                "options": ["Evening", "Night", "Sun", "Morning"],
+                "correct_answer": "Night"
+            },
+            {
+                "question": "Which of these is a dairy product?",
+                "options": ["Milk", "Bread", "Rice", "Apple"],
+                "correct_answer": "Milk"
+            },
+            {
+                "question": "Which animal has black and white stripes?",
+                "options": ["Zebra", "Tiger", "Panda", "Skunk"],
+                "correct_answer": "Zebra"
+            },
+            {
+                "question": "What is the name of the red fruit with seeds on the outside?",
+                "options": ["Apple", "Strawberry", "Cherry", "Grape"],
+                "correct_answer": "Strawberry"
+            },
+            {
+                "question": "Which tool is used to hit nails?",
+                "options": ["Screwdriver", "Hammer", "Wrench", "Pliers"],
+                "correct_answer": "Hammer"
+            },
+            {
+                "question": "Which country has the largest population?",
+                "options": ["India", "USA", "China", "Russia"],
+                "correct_answer": "India"
+            },
+            {
+                "question": "Which element has the chemical symbol 'O'?",
+                "options": ["Osmium", "Oxygen", "Oxide", "Opal"],
+                "correct_answer": "Oxygen"
+            },
+            {
+                "question": "How many degrees are in a right angle?",
+                "options": ["45", "90", "180", "360"],
+                "correct_answer": "90"
+            },
+            {
+                "question": "Which planet is known for its giant red spot?",
+                "options": ["Saturn", "Neptune", "Mars", "Jupiter"],
+                "correct_answer": "Jupiter"
+            },
+            {
+                "question": "Who was the first president of the United States?",
+                "options": ["George Washington", "Thomas Jefferson", "Abraham Lincoln", "John Adams"],
+                "correct_answer": "George Washington"
+            },
+            {
+                "question": "What is the hardest natural substance on Earth?",
+                "options": ["Steel", "Gold", "Diamond", "Granite"],
+                "correct_answer": "Diamond"
+            },
+            {
+                "question": "How many continents are there?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "7"
+            },
+            {
+                "question": "What is the square root of 64?",
+                "options": ["6", "7", "8", "9"],
+                "correct_answer": "8"
+            },
+            {
+                "question": "Which instrument measures air pressure?",
+                "options": ["Thermometer", "Barometer", "Altimeter", "Hygrometer"],
+                "correct_answer": "Barometer"
+            },
+            {
+                "question": "In what year did the Titanic sink?",
+                "options": ["1905", "1912", "1918", "1920"],
+                "correct_answer": "1912"
+            },
+            {
+                "question": "Which country is known as the Land of the Rising Sun?",
+                "options": ["China", "South Korea", "Thailand", "Japan"],
+                "correct_answer": "Japan"
+            },
+            {
+                "question": "What is the main language spoken in Brazil?",
+                "options": ["Spanish", "Portuguese", "French", "English"],
+                "correct_answer": "Portuguese"
+            },
+            {
+                "question": "How many teeth does an adult human usually have?",
+                "options": ["28", "30", "32", "34"],
+                "correct_answer": "32"
+            },
+            {
+                "question": "Which metal is liquid at room temperature?",
+                "options": ["Iron", "Mercury", "Aluminum", "Zinc"],
+                "correct_answer": "Mercury"
+            },
+            {
+                "question": "Who painted the Mona Lisa?",
+                "options": ["Michelangelo", "Vincent van Gogh", "Leonardo da Vinci", "Picasso"],
+                "correct_answer": "Leonardo da Vinci"
+            },
+            {
+                "question": "Which famous scientist developed the three laws of motion?",
+                "options": ["Galileo", "Einstein", "Newton", "Tesla"],
+                "correct_answer": "Newton"
+            },
+            {
+                "question": "Which ocean is the deepest?",
+                "options": ["Atlantic", "Arctic", "Pacific", "Indian"],
+                "correct_answer": "Pacific"
+            },
+            {
+                "question": "What is the capital city of Canada?",
+                "options": ["Toronto", "Ottawa", "Vancouver", "Montreal"],
+                "correct_answer": "Ottawa"
+            },
+            {
+                "question": "Which blood type is known as the universal donor?",
+                "options": ["O+", "O-", "AB+", "A+"],
+                "correct_answer": "O-"
+            },
+            {
+                "question": "What is the boiling point of water at sea level in Celsius?",
+                "options": ["90°C", "95°C", "100°C", "105°C"],
+                "correct_answer": "100°C"
+            },
+            {
+                "question": "What does DNA stand for?",
+                "options": ["Digital Network Array", "Deoxyribonucleic Acid", "Data Navigation Algorithm", "Dynamic Nucleotide Assembly"],
+                "correct_answer": "Deoxyribonucleic Acid"
+            },
+            {
+                "question": "How many players are there on a soccer team (on the field)?",
+                "options": ["9", "10", "11", "12"],
+                "correct_answer": "11"
+            },
+            {
+                "question": "Which country invented paper?",
+                "options": ["Greece", "Egypt", "China", "India"],
+                "correct_answer": "China"
+            },
+            {
+                "question": "Which part of the plant makes food through photosynthesis?",
+                "options": ["Roots", "Stem", "Leaves", "Flowers"],
+                "correct_answer": "Leaves"
+            },
+            {
+                "question": "What is the capital of the United States?",
+                "options": ["New York", "Los Angeles", "Washington, D.C.", "Chicago"],
+                "correct_answer": "Washington, D.C."
+            },
+            {
+                "question": "What is 3/4 expressed as a decimal?",
+                "options": ["0.5", "0.75", "1.25", "0.25"],
+                "correct_answer": "0.75"
+            },
+            {
+                "question": "Who invented the light bulb?",
+                "options": ["Benjamin Franklin", "Isaac Newton", "Thomas Edison", "Nikola Tesla"],
+                "correct_answer": "Thomas Edison"
+            },
+            {
+                "question": "Which of these is a mammal?",
+                "options": ["Shark", "Frog", "Whale", "Penguin"],
+                "correct_answer": "Whale"
+            },
+            {
+                "question": "What is the main function of the heart?",
+                "options": ["Digestion", "Thinking", "Pumping blood", "Breathing"],
+                "correct_answer": "Pumping blood"
+            },
+            {
+                "question": "What do we call a word that has the opposite meaning of another word?",
+                "options": ["Synonym", "Homonym", "Antonym", "Adjective"],
+                "correct_answer": "Antonym"
+            },
+            {
+                "question": "Which planet is known for having rings?",
+                "options": ["Mars", "Saturn", "Neptune", "Earth"],
+                "correct_answer": "Saturn"
+            },
+            {
+                "question": "Who was the 16th president of the United States?",
+                "options": ["George Washington", "John Adams", "Abraham Lincoln", "Franklin Roosevelt"],
+                "correct_answer": "Abraham Lincoln"
+            },
+            {
+                "question": "Which is the largest internal organ in the human body?",
+                "options": ["Heart", "Liver", "Stomach", "Lungs"],
+                "correct_answer": "Liver"
+            },
+            {
+                "question": "What is the plural of 'mouse'?",
+                "options": ["Mouses", "Mices", "Mice", "Mouse"],
+                "correct_answer": "Mice"
+            },
+            {
+                "question": "What tool would you use to measure the length of a pencil?",
+                "options": ["Thermometer", "Scale", "Ruler", "Clock"],
+                "correct_answer": "Ruler"
+            },
+            {
+                "question": "Which ocean is off the east coast of the United States?",
+                "options": ["Pacific", "Arctic", "Atlantic", "Indian"],
+                "correct_answer": "Atlantic"
+            },
+            {
+                "question": "What are the three states of matter?",
+                "options": ["Solid, Liquid, Gas", "Hot, Cold, Warm", "Small, Medium, Large", "Water, Ice, Steam"],
+                "correct_answer": "Solid, Liquid, Gas"
+            },
+            {
+                "question": "Which word in this list is an adjective?",
+                "options": ["Run", "Blue", "Jump", "Sing"],
+                "correct_answer": "Blue"
+            },
+            {
+                "question": "What is 12 x 8?",
+                "options": ["96", "84", "88", "92"],
+                "correct_answer": "96"
+            },
+            {
+                "question": "Which country is located in North America?",
+                "options": ["Brazil", "France", "Mexico", "India"],
+                "correct_answer": "Mexico"
+            },
+            {
+                "question": "What causes night and day?",
+                "options": ["Earth's rotation", "Earth's orbit", "Moon phases", "Sun movement"],
+                "correct_answer": "Earth's rotation"
+            },
+            {
+                "question": "What is the main character in a story called?",
+                "options": ["Narrator", "Antagonist", "Protagonist", "Editor"],
+                "correct_answer": "Protagonist"
+            },
+            {
+                "question": "Which continent is the Sahara Desert located on?",
+                "options": ["Asia", "Australia", "Africa", "Europe"],
+                "correct_answer": "Africa"
+            },
+            {
+                "question": "How many sides does a hexagon have?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "6"
+            },
+            {
+                "question": "What is the boiling point of water in Celsius?",
+                "options": ["90°C", "100°C", "110°C", "120°C"],
+                "correct_answer": "100°C"
+            },
+            {
+                "question": "What do you call an animal that eats only plants?",
+                "options": ["Carnivore", "Omnivore", "Herbivore", "Scavenger"],
+                "correct_answer": "Herbivore"
+            },
+            {
+                "question": "Which American holiday is celebrated on the fourth Thursday of November?",
+                "options": ["Independence Day", "Thanksgiving", "Memorial Day", "Labor Day"],
+                "correct_answer": "Thanksgiving"
+            },
+            {
+                "question": "What kind of sentence is this: 'Please close the door.'?",
+                "options": ["Question", "Statement", "Command", "Exclamation"],
+                "correct_answer": "Command"
+            },
+            {
+                "question": "What is the main source of energy for the Earth?",
+                "options": ["Wind", "Electricity", "The Sun", "The Moon"],
+                "correct_answer": "The Sun"
+            },
+            {
+                "question": "What is the value of the Roman numeral 'X'?",
+                "options": ["5", "10", "15", "20"],
+                "correct_answer": "10"
+            },
+            {
+                "question": "Which planet is the third from the sun?",
+                "options": ["Venus", "Earth", "Mars", "Mercury"],
+                "correct_answer": "Earth"
+            },
+            {
+                "question": "What is a synonym for 'happy'?",
+                "options": ["Sad", "Joyful", "Tired", "Lazy"],
+                "correct_answer": "Joyful"
+            },
+            {
+                "question": "What do we call the person who writes books?",
+                "options": ["Editor", "Librarian", "Author", "Publisher"],
+                "correct_answer": "Author"
+            },
+            {
+                "question": "Which layer of the Earth do we live on?",
+                "options": ["Core", "Mantle", "Crust", "Outer core"],
+                "correct_answer": "Crust"
+            },
+            {
+                "question": "How many hours are in two days?",
+                "options": ["12", "24", "48", "60"],
+                "correct_answer": "48"
+            },
+            {
+                "question": "Which U.S. state is known for Hollywood?",
+                "options": ["Texas", "New York", "California", "Florida"],
+                "correct_answer": "California"
+            },
+            {
+                "question": "What type of energy is found in food?",
+                "options": ["Thermal", "Kinetic", "Chemical", "Solar"],
+                "correct_answer": "Chemical"
+            },
+            {
+                "question": "Which of these is an example of a mammal?",
+                "options": ["Lizard", "Frog", "Bat", "Shark"],
+                "correct_answer": "Bat"
+            },
+            {
+                "question": "What is the process of water turning into vapor called?",
+                "options": ["Condensation", "Evaporation", "Precipitation", "Freezing"],
+                "correct_answer": "Evaporation"
+            },
+            {
+                "question": "Who wrote the Declaration of Independence?",
+                "options": ["George Washington", "Thomas Jefferson", "Benjamin Franklin", "James Madison"],
+                "correct_answer": "Thomas Jefferson"
+            },
+            {
+                "question": "Which shape has four equal sides and four right angles?",
+                "options": ["Rectangle", "Rhombus", "Square", "Trapezoid"],
+                "correct_answer": "Square"
+            },
+            {
+                "question": "How many amendments are in the U.S. Constitution?",
+                "options": ["10", "27", "50", "100"],
+                "correct_answer": "27"
+            },
+            {
+                "question": "What tool is used to look at stars?",
+                "options": ["Microscope", "Telescope", "Periscope", "Stethoscope"],
+                "correct_answer": "Telescope"
+            },
+            {
+                "question": "Which country is famous for the Great Pyramid of Giza?",
+                "options": ["India", "China", "Greece", "Egypt"],
+                "correct_answer": "Egypt"
+            },
+            {
+                "question": "What is the term for animals that eat both plants and meat?",
+                "options": ["Carnivores", "Herbivores", "Omnivores", "Insectivores"],
+                "correct_answer": "Omnivores"
+            },
+            {
+                "question": "How many zeros are in one thousand?",
+                "options": ["1", "2", "3", "4"],
+                "correct_answer": "3"
+            },
+            {
+                "question": "What is a tsunami most often caused by?",
+                "options": ["Hurricane", "Earthquake", "Volcano", "Tornado"],
+                "correct_answer": "Earthquake"
+            },
+            {
+                "question": "What is the past tense of 'run'?",
+                "options": ["Running", "Runned", "Ran", "Runs"],
+                "correct_answer": "Ran"
+            },
+            {
+                "question": "What is the largest land animal?",
+                "options": ["Giraffe", "Hippopotamus", "Rhinoceros", "Elephant"],
+                "correct_answer": "Elephant"
+            },
+            {
+                "question": "What is the term for a group of stars forming a pattern?",
+                "options": ["Galaxy", "Solar System", "Constellation", "Asteroid Belt"],
+                "correct_answer": "Constellation"
+            },
+            {
+                "question": "Which branch of government makes laws in the U.S.?",
+                "options": ["Judicial", "Executive", "Legislative", "Federal"],
+                "correct_answer": "Legislative"
+            },
+            {
+                "question": "What do the lungs help us do?",
+                "options": ["Digest food", "Pump blood", "Breathe", "Think"],
+                "correct_answer": "Breathe"
+            },
+            {
+                "question": "What is 100 divided by 4?",
+                "options": ["20", "25", "30", "40"],
+                "correct_answer": "25"
+            },
+            {
+                "question": "What is the name of the closest star to Earth?",
+                "options": ["Polaris", "Sirius", "The Sun", "Alpha Centauri"],
+                "correct_answer": "The Sun"
+            },
+            {
+                "question": "Which country is famous for the Eiffel Tower?",
+                "options": ["Spain", "Italy", "France", "Germany"],
+                "correct_answer": "France"
+            },
+            {
+                "question": "Which part of speech describes a noun?",
+                "options": ["Verb", "Adverb", "Adjective", "Conjunction"],
+                "correct_answer": "Adjective"
+            },
+            {
+                "question": "How many bones are in the adult human body?",
+                "options": ["196", "206", "216", "226"],
+                "correct_answer": "206"
+            },
+            {
+                "question": "Which U.S. state is the largest by area?",
+                "options": ["Texas", "California", "Alaska", "Montana"],
+                "correct_answer": "Alaska"
+            },
+            {
+                "question": "Which famous ship sank in 1912?",
+                "options": ["Endeavour", "Mayflower", "Titanic", "Lusitania"],
+                "correct_answer": "Titanic"
+            },
+            {
+                "question": "What is the process of turning a liquid into a gas called?",
+                "options": ["Condensation", "Freezing", "Evaporation", "Melting"],
+                "correct_answer": "Evaporation"
+            },
+            {
+                "question": "What is the largest planet in our solar system?",
+                "options": ["Earth", "Saturn", "Neptune", "Jupiter"],
+                "correct_answer": "Jupiter"
+            },
+            {
+                "question": "Which simple machine is a ramp?",
+                "options": ["Lever", "Wheel and axle", "Inclined plane", "Pulley"],
+                "correct_answer": "Inclined plane"
+            },
+            {
+                "question": "What do we call words that sound the same but have different meanings?",
+                "options": ["Synonyms", "Antonyms", "Homophones", "Prefixes"],
+                "correct_answer": "Homophones"
+            },
+            {
+                "question": "Which organ helps digest food and produces bile?",
+                "options": ["Heart", "Liver", "Kidney", "Pancreas"],
+                "correct_answer": "Liver"
+            },
+            {
+                "question": "Which war was fought between the North and South in the United States?",
+                "options": ["Revolutionary War", "Civil War", "World War I", "Mexican-American War"],
+                "correct_answer": "Civil War"
+            },
+            {
+                "question": "What kind of rock is formed from magma or lava?",
+                "options": ["Sedimentary", "Metamorphic", "Igneous", "Fossil"],
+                "correct_answer": "Igneous"
+            },
+            {
+                "question": "How many cents are in a dollar?",
+                "options": ["10", "50", "100", "1,000"],
+                "correct_answer": "100"
+            },
+            {
+                "question": "Which body part helps pump blood?",
+                "options": ["Lungs", "Brain", "Heart", "Stomach"],
+                "correct_answer": "Heart"
+            },
+            {
+                "question": "What is the longest river in the world?",
+                "options": ["Amazon", "Nile", "Mississippi", "Yangtze"],
+                "correct_answer": "Nile"
+            },
+            {
+                "question": "How many states are in the United States?",
+                "options": ["48", "49", "50", "52"],
+                "correct_answer": "50"
+            },
+            {
+                "question": "Which punctuation mark is used at the end of a question?",
+                "options": [".", "!", ",", "?"],
+                "correct_answer": "?"
+            },
+            {
+                "question": "Who is the author of 'Charlotte's Web'?",
+                "options": ["Dr. Seuss", "E.B. White", "J.K. Rowling", "Beverly Cleary"],
+                "correct_answer": "E.B. White"
+            },
+            {
+                "question": "Which material is magnetic?",
+                "options": ["Aluminum", "Copper", "Plastic", "Iron"],
+                "correct_answer": "Iron"
+            },
+            {
+                "question": "Which fraction is the same as 0.5?",
+                "options": ["1/2", "1/3", "2/3", "3/4"],
+                "correct_answer": "1/2"
+            },
+            {
+                "question": "What is the capital of Italy?",
+                "options": ["Venice", "Milan", "Rome", "Naples"],
+                "correct_answer": "Rome"
+            },
+            {
+                "question": "What are the three branches of U.S. government?",
+                "options": [
+                    "Military, Police, Education",
+                    "Executive, Legislative, Judicial",
+                    "Local, State, Federal",
+                    "Democratic, Republican, Independent"
+                ],
+                "correct_answer": "Executive, Legislative, Judicial"
+            },
+            {
+                "question": "What kind of triangle has all sides the same length?",
+                "options": ["Scalene", "Isosceles", "Right", "Equilateral"],
+                "correct_answer": "Equilateral"
+            },
+            {
+                "question": "How many continents are there?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "7"
+            },
+            {
+                "question": "What does CPU stand for?",
+                "options": ["Central Processing Unit", "Computer Power Unit", "Central Program Unit", "Control Processing Unit"],
+                "correct_answer": "Central Processing Unit"
+            },
+            {
+                "question": "Which device do you use to move the cursor on a computer screen?",
+                "options": ["Keyboard", "Mouse", "Monitor", "Printer"],
+                "correct_answer": "Mouse"
+            },
+            {
+                "question": "What does RAM stand for?",
+                "options": ["Read And Memorize", "Random Access Memory", "Run And Manage", "Remote Access Memory"],
+                "correct_answer": "Random Access Memory"
+            },
+            {
+                "question": "Which part of the computer shows images and text?",
+                "options": ["Monitor", "Keyboard", "Printer", "Speaker"],
+                "correct_answer": "Monitor"
+            },
+            {
+                "question": "What do you call a mistake in a computer program?",
+                "options": ["Bug", "Feature", "Code", "File"],
+                "correct_answer": "Bug"
+            },
+            {
+                "question": "What is the name of the main screen of a computer called?",
+                "options": ["Desktop", "Folder", "File", "Window"],
+                "correct_answer": "Desktop"
+            },
+            {
+                "question": "Which key do you press to type a capital letter?",
+                "options": ["Enter", "Shift", "Space", "Tab"],
+                "correct_answer": "Shift"
+            },
+            {
+                "question": "What is the name of the program you use to browse the internet?",
+                "options": ["Browser", "Word Processor", "Calculator", "Spreadsheet"],
+                "correct_answer": "Browser"
+            },
+            {
+                "question": "What does 'HTML' stand for?",
+                "options": [
+                    "HyperText Markup Language",
+                    "HighText Machine Language",
+                    "Hyperloop Machine Language",
+                    "HyperText Markdown Language"
+                ],
+                "correct_answer": "HyperText Markup Language"
+            },
+            {
+                "question": "Which device prints documents from a computer?",
+                "options": ["Scanner", "Printer", "Monitor", "Keyboard"],
+                "correct_answer": "Printer"
+            },
+            {
+                "question": "What is software?",
+                "options": ["Physical parts of a computer", "Computer programs", "A type of hardware", "A computer virus"],
+                "correct_answer": "Computer programs"
+            },
+            {
+                "question": "Which company created the Windows operating system?",
+                "options": ["Apple", "Microsoft", "Google", "IBM"],
+                "correct_answer": "Microsoft"
+            },
+            {
+                "question": "What do we call information sent over the internet?",
+                "options": ["Data", "Hardware", "Software", "Virus"],
+                "correct_answer": "Data"
+            },
+            {
+                "question": "Which of these is NOT an input device?",
+                "options": ["Keyboard", "Mouse", "Monitor", "Scanner"],
+                "correct_answer": "Monitor"
+            },
+            {
+                "question": "What do you use to store files permanently on a computer?",
+                "options": ["RAM", "Hard Drive", "CPU", "Monitor"],
+                "correct_answer": "Hard Drive"
+            },
+            {
+                "question": "What does URL stand for?",
+                "options": [
+                    "Uniform Resource Locator",
+                    "Universal Resource Link",
+                    "Uniform Read Language",
+                    "Unique Resource Locator"
+                ],
+                "correct_answer": "Uniform Resource Locator"
+            },
+            {
+                "question": "Which key do you press to start a new line in a document?",
+                "options": ["Tab", "Enter", "Shift", "Ctrl"],
+                "correct_answer": "Enter"
+            },
+            {
+                "question": "What kind of device is a tablet?",
+                "options": ["Input", "Output", "Storage", "Both Input and Output"],
+                "correct_answer": "Both Input and Output"
+            },
+            {
+                "question": "What is an algorithm?",
+                "options": [
+                    "A set of instructions to solve a problem",
+                    "A type of computer",
+                    "A programming language",
+                    "A computer virus"
+                ],
+                "correct_answer": "A set of instructions to solve a problem"
+            },
+            {
+                "question": "What is the name of the language computers understand?",
+                "options": ["Python", "Binary", "Java", "HTML"],
+                "correct_answer": "Binary"
+            },
+            {
+                "question": "What is the capital city of Canada?",
+                "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+                "correct_answer": "Ottawa"
+            },
+            {
+                "question": "What is the process by which plants make their food?",
+                "options": ["Photosynthesis", "Respiration", "Digestion", "Transpiration"],
+                "correct_answer": "Photosynthesis"
+            },
+            {
+                "question": "Who wrote the play 'Romeo and Juliet'?",
+                "options": ["Mark Twain", "William Shakespeare", "Charles Dickens", "Jane Austen"],
+                "correct_answer": "William Shakespeare"
+            },
+            {
+                "question": "What is 15 multiplied by 6?",
+                "options": ["60", "75", "90", "100"],
+                "correct_answer": "90"
+            },
+            {
+                "question": "Which continent is the Sahara Desert located in?",
+                "options": ["Asia", "Africa", "Australia", "South America"],
+                "correct_answer": "Africa"
+            },
+            {
+                "question": "Which organ is responsible for pumping blood throughout the body?",
+                "options": ["Lungs", "Brain", "Heart", "Liver"],
+                "correct_answer": "Heart"
+            },
+            {
+                "question": "Which gas do humans need to breathe to survive?",
+                "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+                "correct_answer": "Oxygen"
+            },
+            {
+                "question": "What is the past tense of the verb 'go'?",
+                "options": ["Gone", "Going", "Went", "Goed"],
+                "correct_answer": "Went"
+            },
+            {
+                "question": "How many sides does a hexagon have?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "6"
+            },
+            {
+                "question": "Who was the first President of the United States?",
+                "options": ["Thomas Jefferson", "Abraham Lincoln", "George Washington", "John Adams"],
+                "correct_answer": "George Washington"
+            },
+            {
+                "question": "Which planet is known as the Red Planet?",
+                "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+                "correct_answer": "Mars"
+            },
+            {
+                "question": "What type of animal is a frog?",
+                "options": ["Mammal", "Reptile", "Amphibian", "Bird"],
+                "correct_answer": "Amphibian"
+            },
+            {
+                "question": "In what state of matter is water at room temperature?",
+                "options": ["Solid", "Liquid", "Gas", "Plasma"],
+                "correct_answer": "Liquid"
+            },
+            {
+                "question": "Which instrument is used to measure temperature?",
+                "options": ["Thermometer", "Barometer", "Speedometer", "Odometer"],
+                "correct_answer": "Thermometer"
+            },
+            {
+                "question": "What is the largest organ in the human body?",
+                "options": ["Heart", "Liver", "Skin", "Lung"],
+                "correct_answer": "Skin"
+            },
+            {
+                "question": "What is the main language spoken in Brazil?",
+                "options": ["Spanish", "Portuguese", "English", "French"],
+                "correct_answer": "Portuguese"
+            },
+            {
+                "question": "Which shape has three sides?",
+                "options": ["Square", "Triangle", "Rectangle", "Circle"],
+                "correct_answer": "Triangle"
+            },
+            {
+                "question": "What do bees collect from flowers to make honey?",
+                "options": ["Pollen", "Nectar", "Water", "Leaves"],
+                "correct_answer": "Nectar"
+            },
+            {
+                "question": "Who discovered gravity after seeing an apple fall?",
+                "options": ["Albert Einstein", "Isaac Newton", "Galileo Galilei", "Marie Curie"],
+                "correct_answer": "Isaac Newton"
+            },
+            {
+                "question": "Which ocean is the largest on Earth?",
+                "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+                "correct_answer": "Pacific Ocean"
+            },
+            {
+                "question": "What is 100 divided by 25?",
+                "options": ["2", "3", "4", "5"],
+                "correct_answer": "4"
+            },
+            {
+                "question": "Which tool do we use to write or draw on a computer screen?",
+                "options": ["Keyboard", "Mouse", "Stylus", "Monitor"],
+                "correct_answer": "Stylus"
+            },
+            {
+                "question": "What is the main function of roots in a plant?",
+                "options": ["Make food", "Absorb water and nutrients", "Produce seeds", "Make flowers"],
+                "correct_answer": "Absorb water and nutrients"
+            },
+            {
+                "question": "Which of these is a renewable energy source?",
+                "options": ["Coal", "Oil", "Solar", "Natural gas"],
+                "correct_answer": "Solar"
+            },
+            {
+                "question": "What do you call a baby cat?",
+                "options": ["Puppy", "Cub", "Kitten", "Calf"],
+                "correct_answer": "Kitten"
+            },
+            {
+                "question": "What is the chemical symbol for water?",
+                "options": ["WO", "H2O", "O2", "HO2"],
+                "correct_answer": "H2O"
+            },
+            {
+                "question": "Who wrote 'Harry Potter'?",
+                "options": ["J.R.R. Tolkien", "J.K. Rowling", "C.S. Lewis", "Stephen King"],
+                "correct_answer": "J.K. Rowling"
+            },
+            {
+                "question": "Which country is known as the Land of the Rising Sun?",
+                "options": ["China", "Japan", "South Korea", "Thailand"],
+                "correct_answer": "Japan"
+            },
+            {
+                "question": "What is the largest mammal in the world?",
+                "options": ["Elephant", "Blue Whale", "Giraffe", "Hippopotamus"],
+                "correct_answer": "Blue Whale"
+            },
+            {
+                "question": "Which gas do plants take in for photosynthesis?",
+                "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Helium"],
+                "correct_answer": "Carbon dioxide"
+            },
+            {
+                "question": "What is the value of pi (π) rounded to two decimal places?",
+                "options": ["3.14", "3.15", "3.12", "3.13"],
+                "correct_answer": "3.14"
+            },
+            {
+                "question": "Which organ breaks down food in the digestive system?",
+                "options": ["Heart", "Stomach", "Kidney", "Lungs"],
+                "correct_answer": "Stomach"
+            },
+            {
+                "question": "What does the term 'habitat' mean?",
+                "options": [
+                    "The place where an animal lives",
+                    "A type of food",
+                    "A kind of shelter made by humans",
+                    "The movement of animals"
+                ],
+                "correct_answer": "The place where an animal lives"
+            },
+            {
+                "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+                "options": [
+                    "Amelia Earhart",
+                    "Marie Curie",
+                    "Sally Ride",
+                    "Valentina Tereshkova"
+                ],
+                "correct_answer": "Amelia Earhart"
+            },
+            {
+                "question": "What type of energy does the sun provide?",
+                "options": ["Electrical energy", "Solar energy", "Chemical energy", "Nuclear energy"],
+                "correct_answer": "Solar energy"
+            },
+            {
+                "question": "Which instrument measures atmospheric pressure?",
+                "options": ["Thermometer", "Barometer", "Anemometer", "Hygrometer"],
+                "correct_answer": "Barometer"
+            },
+            {
+                "question": "Which of these is a synonym for 'happy'?",
+                "options": ["Sad", "Angry", "Joyful", "Tired"],
+                "correct_answer": "Joyful"
+            },
+            {
+                "question": "What is 45% as a decimal?",
+                "options": ["0.045", "0.45", "4.5", "45"],
+                "correct_answer": "0.45"
+            },
+            {
+                "question": "What is the freezing point of water in degrees Celsius?",
+                "options": ["0", "32", "-1", "100"],
+                "correct_answer": "0"
+            },
+            {
+                "question": "Who invented the telephone?",
+                "options": [
+                    "Thomas Edison",
+                    "Alexander Graham Bell",
+                    "Nikola Tesla",
+                    "Benjamin Franklin"
+                ],
+                "correct_answer": "Alexander Graham Bell"
+            },
+            {
+                "question": "What is the plural form of 'mouse'?",
+                "options": ["Mouses", "Mices", "Mouse", "Mice"],
+                "correct_answer": "Mice"
+            },
+            {
+                "question": "Which continent is also a country?",
+                "options": ["Australia", "Europe", "Africa", "Asia"],
+                "correct_answer": "Australia"
+            },
+            {
+                "question": "What is the main source of energy for the Earth's weather?",
+                "options": ["The Moon", "The Sun", "The Oceans", "Volcanoes"],
+                "correct_answer": "The Sun"
+            },
+            {
+                "question": "What is the smallest prime number?",
+                "options": ["0", "1", "2", "3"],
+                "correct_answer": "2"
+            },
+            {
+                "question": "What is the term for animals that eat only plants?",
+                "options": ["Carnivores", "Omnivores", "Herbivores", "Detritivores"],
+                "correct_answer": "Herbivores"
+            },
+            {
+                "question": "What is the chemical formula for table salt?",
+                "options": ["NaCl", "H2O", "CO2", "O2"],
+                "correct_answer": "NaCl"
+            },
+            {
+                "question": "Which of these is NOT a renewable resource?",
+                "options": ["Wind", "Coal", "Solar", "Hydropower"],
+                "correct_answer": "Coal"
+            },
+            {
+                "question": "How many degrees are in a right angle?",
+                "options": ["45", "90", "180", "360"],
+                "correct_answer": "90"
+            },
+            {
+                "question": "What is the largest planet in our solar system?",
+                "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+                "correct_answer": "Jupiter"
+            },
+            {
+                "question": "Which gas is most abundant in the Earth's atmosphere?",
+                "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+                "correct_answer": "Nitrogen"
+            },
+            {
+                "question": "Who painted the Mona Lisa?",
+                "options": ["Vincent van Gogh", "Leonardo da Vinci", "Pablo Picasso", "Claude Monet"],
+                "correct_answer": "Leonardo da Vinci"
+            },
+            {
+                "question": "What is the longest river in the world?",
+                "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+                "correct_answer": "Nile"
+            },
+            {
+                "question": "Which planet has rings around it?",
+                "options": ["Mars", "Jupiter", "Saturn", "Venus"],
+                "correct_answer": "Saturn"
+            },
+            {
+                "question": "What is the main ingredient in bread?",
+                "options": ["Rice", "Flour", "Sugar", "Salt"],
+                "correct_answer": "Flour"
+            },
+            {
+                "question": "Which country is famous for the Great Pyramid of Giza?",
+                "options": ["Mexico", "Egypt", "China", "Greece"],
+                "correct_answer": "Egypt"
+            },
+            {
+                "question": "How many legs does a spider have?",
+                "options": ["6", "8", "10", "12"],
+                "correct_answer": "8"
+            },
+            {
+                "question": "What is the boiling point of water in degrees Celsius?",
+                "options": ["50", "75", "100", "150"],
+                "correct_answer": "100"
+            },
+            {
+                "question": "Which instrument is used to look at stars and planets?",
+                "options": ["Microscope", "Telescope", "Periscope", "Binoculars"],
+                "correct_answer": "Telescope"
+            },
+            {
+                "question": "What is the smallest continent by land area?",
+                "options": ["Europe", "Australia", "Antarctica", "South America"],
+                "correct_answer": "Australia"
+            },
+            {
+                "question": "Who wrote 'The Adventures of Tom Sawyer'?",
+                "options": ["Mark Twain", "Charles Dickens", "J.K. Rowling", "Ernest Hemingway"],
+                "correct_answer": "Mark Twain"
+            },
+            {
+                "question": "What is the main function of leaves on a plant?",
+                "options": [
+                    "Store water",
+                    "Absorb sunlight for photosynthesis",
+                    "Support the plant",
+                    "Produce seeds"
+                ],
+                "correct_answer": "Absorb sunlight for photosynthesis"
+            },
+            {
+                "question": "What is the chemical symbol for gold?",
+                "options": ["Ag", "Au", "Gd", "Go"],
+                "correct_answer": "Au"
+            },
+            {
+                "question": "Which language is primarily spoken in Spain?",
+                "options": ["Spanish", "French", "Portuguese", "Italian"],
+                "correct_answer": "Spanish"
+            },
+            {
+                "question": "How many sides does a pentagon have?",
+                "options": ["4", "5", "6", "7"],
+                "correct_answer": "5"
+            },
+            {
+                "question": "Which organ helps you breathe?",
+                "options": ["Heart", "Lungs", "Kidneys", "Stomach"],
+                "correct_answer": "Lungs"
+            },
+            {
+                "question": "What is the freezing point of water in Fahrenheit?",
+                "options": ["0°F", "32°F", "100°F", "212°F"],
+                "correct_answer": "32°F"
+            },
+            {
+                "question": "What is a group of stars called?",
+                "options": ["Galaxy", "Solar system", "Constellation", "Nebula"],
+                "correct_answer": "Constellation"
+            },
+            {
+                "question": "Who was the first person to walk on the Moon?",
+                "options": ["Yuri Gagarin", "Buzz Aldrin", "Neil Armstrong", "Michael Collins"],
+                "correct_answer": "Neil Armstrong"
+            },
+            {
+                "question": "Which is the fastest land animal?",
+                "options": ["Lion", "Tiger", "Cheetah", "Horse"],
+                "correct_answer": "Cheetah"
+            },
+            {
+                "question": "Which element do plants need most for growth?",
+                "options": ["Nitrogen", "Carbon", "Hydrogen", "Oxygen"],
+                "correct_answer": "Nitrogen"
+            },
+            {
+                "question": "What is 12 squared (12²)?",
+                "options": ["24", "144", "122", "12"],
+                "correct_answer": "144"
+            },
+            {
+                "question": "What do you call a word that has the opposite meaning of another word?",
+                "options": ["Synonym", "Antonym", "Homonym", "Pronoun"],
+                "correct_answer": "Antonym"
+            },
+            {
+                "question": "What is the term for animals that eat both plants and animals?",
+                "options": ["Carnivores", "Herbivores", "Omnivores", "Insectivores"],
+                "correct_answer": "Omnivores"
+            },
+            {
+                "question": "What is the largest bone in the human body?",
+                "options": ["Femur", "Skull", "Humerus", "Spine"],
+                "correct_answer": "Femur"
+            },
+            {
+                "question": "What is the largest planet in our solar system?",
+                "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+                "correct_answer": "Jupiter"
+            },
+            {
+                "question": "Which organ is responsible for filtering blood in the human body?",
+                "options": ["Liver", "Kidneys", "Heart", "Lungs"],
+                "correct_answer": "Kidneys"
+            },
+            {
+                "question": "What is the main language spoken in Argentina?",
+                "options": ["Spanish", "Portuguese", "English", "French"],
+                "correct_answer": "Spanish"
+            },
+            {
+                "question": "How many continents are there on Earth?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "7"
+            },
+            {
+                "question": "What is the process of water changing from liquid to gas called?",
+                "options": ["Condensation", "Evaporation", "Precipitation", "Freezing"],
+                "correct_answer": "Evaporation"
+            },
+            {
+                "question": "What kind of animal is a dolphin?",
+                "options": ["Fish", "Mammal", "Reptile", "Amphibian"],
+                "correct_answer": "Mammal"
+            },
+            {
+                "question": "What tool is used to measure temperature?",
+                "options": ["Thermometer", "Barometer", "Hygrometer", "Anemometer"],
+                "correct_answer": "Thermometer"
+            },
+            {
+                "question": "Which gas do humans exhale?",
+                "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+                "correct_answer": "Carbon dioxide"
+            },
+            {
+                "question": "Who is known as the father of computers?",
+                "options": [
+                    "Charles Babbage",
+                    "Alan Turing",
+                    "Bill Gates",
+                    "Steve Jobs"
+                ],
+                "correct_answer": "Charles Babbage"
+            },
+            {
+                "question": "Which element is needed to make steel?",
+                "options": ["Carbon", "Iron", "Oxygen", "Copper"],
+                "correct_answer": "Iron"
+            },
+            {
+                "question": "What is the term for a word that sounds the same as another but has a different meaning?",
+                "options": ["Synonym", "Antonym", "Homophone", "Homonym"],
+                "correct_answer": "Homophone"
+            },
+            {
+                "question": "Which planet is known as the Earth's twin because of its similar size and structure?",
+                "options": ["Mars", "Venus", "Mercury", "Jupiter"],
+                "correct_answer": "Venus"
+            },
+            {
+                "question": "What is the name of the process by which plants lose water through their leaves?",
+                "options": ["Photosynthesis", "Transpiration", "Respiration", "Condensation"],
+                "correct_answer": "Transpiration"
+            },
+            {
+                "question": "Which famous scientist developed the theory of relativity?",
+                "options": ["Isaac Newton", "Albert Einstein", "Galileo Galilei", "Nikola Tesla"],
+                "correct_answer": "Albert Einstein"
+            },
+            {
+                "question": "Which of these is a nonrenewable resource?",
+                "options": ["Solar energy", "Coal", "Wind energy", "Hydropower"],
+                "correct_answer": "Coal"
+            },
+            {
+                "question": "How many legs does an insect have?",
+                "options": ["4", "6", "8", "10"],
+                "correct_answer": "6"
+            },
+            {
+                "question": "Which continent is the largest in size?",
+                "options": ["Africa", "Asia", "North America", "Europe"],
+                "correct_answer": "Asia"
+            },
+            {
+                "question": "What is the basic unit of life?",
+                "options": ["Organ", "Cell", "Tissue", "Organism"],
+                "correct_answer": "Cell"
+            },
+            {
+                "question": "What is 9 multiplied by 8?",
+                "options": ["72", "81", "69", "79"],
+                "correct_answer": "72"
+            },
+            {
+                "question": "Which ocean is located between Africa and Australia?",
+                "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+                "correct_answer": "Indian Ocean"
+            },
+            {
+                "question": "What is the main function of red blood cells?",
+                "options": [
+                    "Fight infections",
+                    "Carry oxygen",
+                    "Clot blood",
+                    "Produce hormones"
+                ],
+                "correct_answer": "Carry oxygen"
+            },
+            {
+                "question": "What is the plural of 'child'?",
+                "options": ["Childs", "Children", "Childes", "Childrens"],
+                "correct_answer": "Children"
+            },
+            {
+                "question": "Which vitamin is produced when skin is exposed to sunlight?",
+                "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+                "correct_answer": "Vitamin D"
+            },
+            {
+                "question": "Which country is home to the kangaroo?",
+                "options": ["South Africa", "India", "Australia", "Brazil"],
+                "correct_answer": "Australia"
+            },
+            {
+                "question": "What is the freezing point of water in Kelvin?",
+                "options": ["0 K", "100 K", "273 K", "373 K"],
+                "correct_answer": "273 K"
+            },
+            {
+                "question": "What color is the sky on a clear day?",
+                "options": ["Blue", "Green", "Red", "Yellow"],
+                "correct_answer": "Blue"
+            },
+            {
+                "question": "How many legs does a dog have?",
+                "options": ["2", "4", "6", "8"],
+                "correct_answer": "4"
+            },
+            {
+                "question": "What is the name of the planet we live on?",
+                "options": ["Mars", "Earth", "Venus", "Jupiter"],
+                "correct_answer": "Earth"
+            },
+            {
+                "question": "Which fruit is red and often eaten in pies?",
+                "options": ["Banana", "Apple", "Orange", "Grapes"],
+                "correct_answer": "Apple"
+            },
+            {
+                "question": "What do you use to write on paper?",
+                "options": ["Brush", "Pencil", "Spoon", "Scissors"],
+                "correct_answer": "Pencil"
+            },
+            {
+                "question": "Which animal says 'meow'?",
+                "options": ["Dog", "Cat", "Cow", "Horse"],
+                "correct_answer": "Cat"
+            },
+            {
+                "question": "How many days are in a week?",
+                "options": ["5", "6", "7", "8"],
+                "correct_answer": "7"
+            },
+            {
+                "question": "What color are bananas?",
+                "options": ["Red", "Yellow", "Blue", "Purple"],
+                "correct_answer": "Yellow"
+            },
+            {
+                "question": "Which season is the coldest?",
+                "options": ["Summer", "Spring", "Winter", "Fall"],
+                "correct_answer": "Winter"
+            },
+            {
+                "question": "What is the name of Mickey Mouse's dog?",
+                "options": ["Goofy", "Pluto", "Donald", "Daisy"],
+                "correct_answer": "Pluto"
+            },
+            {
+                "question": "How many fingers do most people have on one hand?",
+                "options": ["3", "4", "5", "6"],
+                "correct_answer": "5"
+            },
+            {
+                "question": "What do bees make?",
+                "options": ["Milk", "Honey", "Butter", "Sugar"],
+                "correct_answer": "Honey"
+            },
+            {
+                "question": "Which number comes after 10?",
+                "options": ["9", "11", "12", "13"],
+                "correct_answer": "11"
+            },
+            {
+                "question": "What do you wear on your feet to walk outside?",
+                "options": ["Hat", "Gloves", "Shoes", "Socks"],
+                "correct_answer": "Shoes"
+            },
+            {
+                "question": "Which animal has a long trunk?",
+                "options": ["Elephant", "Lion", "Giraffe", "Monkey"],
+                "correct_answer": "Elephant"
+            },
+            {
+                "question": "What color do you get when you mix red and yellow?",
+                "options": ["Purple", "Green", "Orange", "Brown"],
+                "correct_answer": "Orange"
+            },
+            {
+                "question": "How many wheels does a bicycle have?",
+                "options": ["1", "2", "3", "4"],
+                "correct_answer": "2"
+            },
+            {
+                "question": "What do plants need to grow?",
+                "options": ["Water", "Candy", "Oil", "Soap"],
+                "correct_answer": "Water"
+            },
+            {
+                "question": "What is the name of the toy cowboy in 'Toy Story'?",
+                "options": ["Buzz", "Woody", "Jessie", "Rex"],
+                "correct_answer": "Woody"
+            },
+            {
+                "question": "Which animal is known as 'man's best friend'?",
+                "options": ["Cat", "Dog", "Fish", "Bird"],
+                "correct_answer": "Dog"
+            },
+            {
+                "question": "What do you call frozen water?",
+                "options": ["Snow", "Ice", "Rain", "Steam"],
+                "correct_answer": "Ice"
+            },
+            {
+                "question": "Which shape has four equal sides?",
+                "options": ["Triangle", "Circle", "Square", "Rectangle"],
+                "correct_answer": "Square"
+            },
+            {
+                "question": "What is 5 plus 3?",
+                "options": ["7", "8", "9", "10"],
+                "correct_answer": "8"
+            },
+            {
+                "question": "Which holiday do people decorate trees and exchange gifts?",
+                "options": ["Halloween", "Thanksgiving", "Christmas", "Easter"],
+                "correct_answer": "Christmas"
+            },
+            {
+                "question": "What sound does a cow make?",
+                "options": ["Moo", "Bark", "Meow", "Quack"],
+                "correct_answer": "Moo"
+            }
+        ]
+}
